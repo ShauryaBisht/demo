@@ -5,7 +5,7 @@ assignment:
 issues:
   min_body_length: 50
   needs_info_label: "needs-more-info"
-  stale_threshold: 0.00138
+  stale_threshold: 1             #Number of days
 
 pull_requests:
   enforce_conventional_titles: true

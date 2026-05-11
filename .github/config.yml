@@ -1,0 +1,15 @@
+assignment:
+  min_role: "CONTRIBUTOR" 
+  auto_label: "assigned"
+
+issues:
+  min_body_length: 50
+  needs_info_label: "needs-more-info"
+  stale_threshold: 0.00138
+
+pull_requests:
+  enforce_conventional_titles: true
+  size_labeling: true
+  thresholds:
+   medium: 100
+   large: 500
